@@ -25,3 +25,8 @@ interface RepositoryDataSiswa {
         id: Int
     ): Response<Void>
 }
+
+class JaringanRepositoryDataSiswa(
+    private val serviceApiSiswa: ServiceApiSiswa
+) : RepositoryDataSiswa {
+
