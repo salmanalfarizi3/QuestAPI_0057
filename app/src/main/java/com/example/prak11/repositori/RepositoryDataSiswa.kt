@@ -43,3 +43,14 @@ class JaringanRepositoryDataSiswa(
     ): DataSiswa =
         serviceApiSiswa.getSatuSiswa(id)
 
+    override suspend fun editSatuSiswa(
+        id: Int,
+        dataSiswa: DataSiswa
+    ): Response<Void> =
+        serviceApiSiswa.editSatuSiswa(id, dataSiswa)
+
+    override suspend fun hapusSatuSiswa(
+        id: Int
+    ): Response<Void> =
+        serviceApiSiswa.hapusSatuSiswa(id)
+}
