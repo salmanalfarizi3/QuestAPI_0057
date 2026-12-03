@@ -11,17 +11,8 @@ interface RepositoryDataSiswa {
     suspend fun postDataSiswa(
         dataSiswa: DataSiswa
     ): Response<Void>
-}
 
-class JaringanRepositoryDataSiswa(
-    private val serviceApiSiswa: ServiceApiSiswa
-) : RepositoryDataSiswa {
+    suspend fun getSatuSiswa(
+        id: Int
+    ): DataSiswa
 
-    override suspend fun getDataSiswa(): List<DataSiswa> =
-        serviceApiSiswa.getSiswa()
-
-    override suspend fun postDataSiswa(
-        dataSiswa: DataSiswa
-    ): Response<Void> =
-        serviceApiSiswa.postSiswa(dataSiswa)
-}
