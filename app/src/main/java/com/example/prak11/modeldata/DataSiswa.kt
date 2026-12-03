@@ -1,4 +1,3 @@
-
 package com.example.prak11.modeldata
 
 import kotlinx.serialization.Serializable
@@ -10,3 +9,6 @@ data class DataSiswa(
     val alamat: String,
     val telpon: String
 )
+
+data class UIStateSiswa(
+    val detailSiswa: DetailSiswa = DetailSiswa(),
