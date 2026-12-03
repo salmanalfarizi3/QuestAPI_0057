@@ -20,3 +20,8 @@ interface RepositoryDataSiswa {
         id: Int,
         dataSiswa: DataSiswa
     ): Response<Void>
+
+    suspend fun hapusSatuSiswa(
+        id: Int
+    ): Response<Void>
+}
