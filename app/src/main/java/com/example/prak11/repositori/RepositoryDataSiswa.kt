@@ -16,3 +16,7 @@ interface RepositoryDataSiswa {
         id: Int
     ): DataSiswa
 
+    suspend fun editSatuSiswa(
+        id: Int,
+        dataSiswa: DataSiswa
+    ): Response<Void>
